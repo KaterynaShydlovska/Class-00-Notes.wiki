@@ -15,6 +15,13 @@ the jQuery() functions lets you access the jQuery tools, the shorthand for this 
 **### ## ## Events?**
 All the different visitors' actions that a web page can respond to are called events.
 
+
+CSS 
+box-sizing
+*{
+box-sizing: border-box;
+}
+
 An event represents the precise moment when something happens.
 
 Examples:
