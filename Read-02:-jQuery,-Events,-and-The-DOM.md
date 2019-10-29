@@ -12,7 +12,7 @@ load the jQuery script in your html with a script tag, place it inside the body 
 after the jQuery script line you can load Javascript that uses jQuery.
 the jQuery() functions lets you access the jQuery tools, the shorthand for this function is $().
 
-## Events?
+**### ## ## Events?**
 All the different visitors' actions that a web page can respond to are called events.
 
 An event represents the precise moment when something happens.
