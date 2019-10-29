@@ -25,7 +25,8 @@ selecting a radio button;
 clicking on an element;
 The term "fires/fired" is often used with events. Example: "The keypress event is fired, the moment you press a key".
 
-CSS 
+**CSS **
+
 box-sizing
 *{
 box-sizing: border-box;
