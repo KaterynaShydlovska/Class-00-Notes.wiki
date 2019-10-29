@@ -16,12 +16,6 @@ the jQuery() functions lets you access the jQuery tools, the shorthand for this 
 All the different visitors' actions that a web page can respond to are called events.
 
 
-CSS 
-box-sizing
-*{
-box-sizing: border-box;
-}
-
 An event represents the precise moment when something happens.
 
 Examples:
@@ -31,3 +25,11 @@ selecting a radio button;
 clicking on an element;
 The term "fires/fired" is often used with events. Example: "The keypress event is fired, the moment you press a key".
 
+CSS 
+box-sizing
+*{
+box-sizing: border-box;
+}
+
+overflow: hidden;
+inline-block - gives some white space beetween blocks(boxes);
