@@ -7,6 +7,10 @@ HTML event methods
 Effects and animations
 AJAX
 Utilities
+## How to use jQuery
+load the jQuery script in your html with a script tag, place it inside the body element. You can get the jQuery script to load from jquery.org.
+after the jQuery script line you can load Javascript that uses jQuery.
+the jQuery() functions lets you access the jQuery tools, the shorthand for this function is $().
 
 ## Events?
 All the different visitors' actions that a web page can respond to are called events.
