@@ -13,3 +13,9 @@ We can also use a CDN-hosted version, which has the added benefit that the same 
 
 
 https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+
+**# Flex Box**
+
+flex-start(start or end)
+"row", "column"
