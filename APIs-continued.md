@@ -6,6 +6,8 @@ The most common HTTP methods:
 -POST
 -PUT
 -DELETE
+
+
 REST (Representational State Transfer) is a term defined by Roy Fielding in his doctoral dissertation (Links to an external site.) at UC Irvine in 2000. Fielding helped write HTTP. REST uses hypertext transfer protocol to constrain how machines can talk to one another and pass information/resources: they have to use a universal, standard set of nouns and verbs.
 
 Basically - The API is the messenger, and REST lets us use HTTP requests to format messages. RESTful APIs conform to the REST constraints.
